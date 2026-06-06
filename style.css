@@ -1,0 +1,79 @@
+.header{
+    background-color: black;
+    display: flex;
+    flex-wrap: wrap;
+    color: white;
+    width: 100%;
+}
+.header>img{
+    height: 50px;
+}
+.header>div{
+    padding-left: 200px;
+}
+.header>div>h3{
+    display: inline;
+    padding-left: 20px;
+    justify-self: center;
+}
+.hero>img{
+    width: 100%;
+}
+.animate__animated{
+    justify-self: center;
+}
+.gray{
+    color: gray;
+}
+.images>img{
+    height: 400px;
+    width: auto;
+    margin-left: 40px;
+    padding-left: 80px;
+}
+.images>img:hover{
+    transform: translateY(-10px)
+}
+.video>video{
+    width: 100%;
+}
+.advanced{
+    display: flex;
+    flex-wrap:  wrap;
+}
+.advanced>div{
+    padding-left: 20px;
+}
+.reverse{
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+.reverse>div>img{
+    padding-left: 265px;
+}
+img.shark6{
+    width: 100%;
+}
+.bg{
+    position: relative;
+}
+.btn{
+    position: absolute;
+    top: 750px;
+    left: 500px;
+}
+.redifining{
+    background-color: black;
+    color: white;
+}
+.redifining>div{
+    justify-self: center;
+}
+.outro{
+    background-color:#121212;
+    color: white;
+    display: flex;
+}
+.outro>div{
+    margin-left: 100px;
+}
